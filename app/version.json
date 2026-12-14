@@ -2,5 +2,5 @@
   "android": 12,
   "apk": "https://teesmisato.github.io/app/TEES_ONE.apk",
   "ios": 28,
-  "testflight": "https://testflight.apple.com/join/2cTe321Q"
+  "testflight": "itms-beta://"
 }
